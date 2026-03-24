@@ -1,0 +1,9 @@
+CREATE DATABASE teste34;
+
+USE teste34;
+
+CREATE TABLE teste (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(100),
+  email VARCHAR(100)
+);
